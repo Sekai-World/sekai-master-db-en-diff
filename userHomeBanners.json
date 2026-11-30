@@ -96,17 +96,6 @@
     "url": "https:\/\/www.colorfulstage.com\/news\/detail\/000852.html"
   },
   {
-    "homeBannerId": 100466,
-    "seq": 110,
-    "homeBannerType": "general",
-    "name": "[ガチャ]ビビバス箱イベ_ガチャバナー",
-    "assetbundleName": "banner_gacha861",
-    "transitionDestinationType": "gacha",
-    "transitionDestinationId": 861,
-    "startAt": 1795204800000,
-    "endAt": 1796068799000
-  },
-  {
     "homeBannerId": 100468,
     "seq": 100,
     "homeBannerType": "event",
@@ -116,5 +105,16 @@
     "transitionDestinationId": 187,
     "startAt": 1795215600000,
     "endAt": 1796079599000
+  },
+  {
+    "homeBannerId": 100476,
+    "seq": 110,
+    "homeBannerType": "general",
+    "name": "[ガチャ]レオニ箱イベ_ガチャバナー",
+    "assetbundleName": "banner_gacha864",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 864,
+    "startAt": 1796068800000,
+    "endAt": 1796932799000
   }
 ]
