@@ -32,24 +32,14 @@
     "endAt": 4102473540000
   },
   {
-    "homeBannerId": 1206,
-    "seq": 200,
+    "homeBannerId": 1221,
+    "seq": 160,
     "homeBannerType": "general",
-    "name": "劇場版★2メンバーコレクションバンドル",
-    "assetbundleName": "banner_shop_movie_character_ticket_gl",
-    "transitionDestinationType": "billing_shop_for_value_set",
-    "startAt": 1778180400000,
-    "endAt": 1796630399000
-  },
-  {
-    "homeBannerId": 1220,
-    "seq": 120,
-    "homeBannerType": "general",
-    "name": "Black Friday Sale 2026",
-    "assetbundleName": "banner_shop_blackfridaysale2022",
+    "name": "5周年クリスタルショップ_GL",
+    "assetbundleName": "banner_shop_5th_anniversary_gl",
     "transitionDestinationType": "billing_shop_for_jewel",
-    "startAt": 1795420800000,
-    "endAt": 1796630399000
+    "startAt": 1796630400000,
+    "endAt": 1797623999000
   },
   {
     "homeBannerId": 1222,
@@ -106,6 +96,50 @@
     "endAt": 1796673599000
   },
   {
+    "homeBannerId": 1228,
+    "seq": 50,
+    "homeBannerType": "general",
+    "name": "GL[ガチャ]プレプレガチャ全体バナー",
+    "assetbundleName": "banner_gacha_tab36_gl",
+    "transitionDestinationType": "gacha_tab_parent",
+    "transitionDestinationId": 100006,
+    "startAt": 1796630400000,
+    "endAt": 1797623999000
+  },
+  {
+    "homeBannerId": 1229,
+    "seq": 30,
+    "homeBannerType": "general",
+    "name": "5th Anniversary 1\/3 Your Pick Gacha (Limited Edition)",
+    "assetbundleName": "banner_gacha101199_gl",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 101199,
+    "startAt": 1796630400000,
+    "endAt": 1797623999000
+  },
+  {
+    "homeBannerId": 1230,
+    "seq": 40,
+    "homeBannerType": "general",
+    "name": "5th Anniversary Memorial Select Gacha",
+    "assetbundleName": "banner_gacha101200_gl",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 101200,
+    "startAt": 1796630400000,
+    "endAt": 1797623999000
+  },
+  {
+    "homeBannerId": 1231,
+    "seq": 200,
+    "homeBannerType": "general",
+    "name": "5th Anniversary Free Gacha",
+    "assetbundleName": "banner_gacha101201_gl",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 101201,
+    "startAt": 1796630400000,
+    "endAt": 1799395199000
+  },
+  {
     "homeBannerId": 1234,
     "seq": 9999,
     "homeBannerType": "general",
@@ -147,17 +181,6 @@
     "transitionDestinationId": 188,
     "startAt": 1796079600000,
     "endAt": 1796943599000
-  },
-  {
-    "homeBannerId": 100481,
-    "seq": 140,
-    "homeBannerType": "general",
-    "name": "Shizuku Hinomori Happy Birthday 2026 Gacha",
-    "assetbundleName": "banner_gacha866",
-    "transitionDestinationType": "gacha",
-    "transitionDestinationId": 866,
-    "startAt": 1796198400000,
-    "endAt": 1796630400000
   },
   {
     "homeBannerId": 100482,
