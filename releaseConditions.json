@@ -8811,6 +8811,41 @@
     "releaseConditionTypeLevel": 60
   },
   {
+    "id": 31295,
+    "sentence": "View Part 1 and reach Level 60 to unlock.",
+    "releaseConditionType": "card_level",
+    "releaseConditionTypeId": 1295,
+    "releaseConditionTypeLevel": 60
+  },
+  {
+    "id": 31296,
+    "sentence": "View Part 1 and reach Level 60 to unlock.",
+    "releaseConditionType": "card_level",
+    "releaseConditionTypeId": 1296,
+    "releaseConditionTypeLevel": 60
+  },
+  {
+    "id": 31297,
+    "sentence": "View Part 1 and reach Level 60 to unlock.",
+    "releaseConditionType": "card_level",
+    "releaseConditionTypeId": 1297,
+    "releaseConditionTypeLevel": 60
+  },
+  {
+    "id": 31298,
+    "sentence": "View Part 1 and reach Level 50 to unlock.",
+    "releaseConditionType": "card_level",
+    "releaseConditionTypeId": 1298,
+    "releaseConditionTypeLevel": 50
+  },
+  {
+    "id": 31299,
+    "sentence": "View Part 1 and reach Level 30 to unlock.",
+    "releaseConditionType": "card_level",
+    "releaseConditionTypeId": 1299,
+    "releaseConditionTypeLevel": 30
+  },
+  {
     "id": 40001,
     "sentence": "Clear on EXPERT with 7 or fewer GOOD or lower taps.",
     "releaseConditionType": "music_difficulty_better_play",
@@ -13463,6 +13498,13 @@
     "sentence": "Clear on EXPERT with 7 or fewer GOOD or lower taps.",
     "releaseConditionType": "music_difficulty_better_play",
     "releaseConditionTypeId": 3344,
+    "releaseConditionTypeQuantity": 7
+  },
+  {
+    "id": 40670,
+    "sentence": "Clear on EXPERT with 7 or fewer GOOD or lower taps.",
+    "releaseConditionType": "music_difficulty_better_play",
+    "releaseConditionTypeId": 3349,
     "releaseConditionTypeQuantity": 7
   },
   {
@@ -32028,6 +32070,90 @@
     "releaseConditionTypeLevel": 5
   },
   {
+    "id": 66180,
+    "sentence": "Obtain \"A Memory In My Hand\" Mafuyu Asahina.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1295,
+    "releaseConditionTypeLevel": 0
+  },
+  {
+    "id": 66181,
+    "sentence": "Reach Mastery Rank 1 with \"A Memory In My Hand\" Mafuyu Asahina to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1295,
+    "releaseConditionTypeLevel": 1
+  },
+  {
+    "id": 66182,
+    "sentence": "Reach Mastery Rank 3 with \"A Memory In My Hand\" Mafuyu Asahina to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1295,
+    "releaseConditionTypeLevel": 3
+  },
+  {
+    "id": 66183,
+    "sentence": "Reach Mastery Rank 5 with \"A Memory In My Hand\" Mafuyu Asahina to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1295,
+    "releaseConditionTypeLevel": 5
+  },
+  {
+    "id": 66190,
+    "sentence": "Obtain \"A Thrilling Chase\" Kohane Azusawa.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1296,
+    "releaseConditionTypeLevel": 0
+  },
+  {
+    "id": 66191,
+    "sentence": "Reach Mastery Rank 1 with \"A Thrilling Chase\" Kohane Azusawa to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1296,
+    "releaseConditionTypeLevel": 1
+  },
+  {
+    "id": 66192,
+    "sentence": "Reach Mastery Rank 3 with \"A Thrilling Chase\" Kohane Azusawa to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1296,
+    "releaseConditionTypeLevel": 3
+  },
+  {
+    "id": 66193,
+    "sentence": "Reach Mastery Rank 5 with \"A Thrilling Chase\" Kohane Azusawa to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1296,
+    "releaseConditionTypeLevel": 5
+  },
+  {
+    "id": 66200,
+    "sentence": "Obtain \"Amusement Foreseen\" Megurine Luka.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1297,
+    "releaseConditionTypeLevel": 0
+  },
+  {
+    "id": 66201,
+    "sentence": "Reach Mastery Rank 1 with \"Amusement Foreseen\" Megurine Luka to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1297,
+    "releaseConditionTypeLevel": 1
+  },
+  {
+    "id": 66202,
+    "sentence": "Reach Mastery Rank 3 with \"Amusement Foreseen\" Megurine Luka to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1297,
+    "releaseConditionTypeLevel": 3
+  },
+  {
+    "id": 66203,
+    "sentence": "Reach Mastery Rank 5 with \"Amusement Foreseen\" Megurine Luka to unlock.",
+    "releaseConditionType": "master_rank",
+    "releaseConditionTypeId": 1297,
+    "releaseConditionTypeLevel": 5
+  },
+  {
     "id": 70001,
     "sentence": "Reach Character Rank 1 to unlock.",
     "releaseConditionType": "character_rank",
@@ -42920,6 +43046,61 @@
     "releaseConditionTypeId": 1001530
   },
   {
+    "id": 118801,
+    "sentence": "Earn 12,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 12000
+  },
+  {
+    "id": 118802,
+    "sentence": "Earn 32,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 32000
+  },
+  {
+    "id": 118803,
+    "sentence": "Earn 52,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 52000
+  },
+  {
+    "id": 118804,
+    "sentence": "Earn 76,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 76000
+  },
+  {
+    "id": 118805,
+    "sentence": "Earn 100,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 100000
+  },
+  {
+    "id": 118806,
+    "sentence": "Earn 125,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 125000
+  },
+  {
+    "id": 118807,
+    "sentence": "Earn 150,000 Event Pts.",
+    "releaseConditionType": "event_point",
+    "releaseConditionTypeId": 189,
+    "releaseConditionTypeQuantity": 150000
+  },
+  {
+    "id": 118808,
+    "sentence": "View episode 8 of Finding the True Ending, Together.",
+    "releaseConditionType": "event_story",
+    "releaseConditionTypeId": 1001538
+  },
+  {
     "id": 800001,
     "sentence": "Join Virtual Show",
     "releaseConditionType": "virtual_live_participation",
@@ -49869,6 +50050,12 @@
     "sentence": "「仰ぐ夜空に、星は紛れてアフターライブ」に参加",
     "releaseConditionType": "stamp_id_gl",
     "releaseConditionTypeId": 928
+  },
+  {
+    "id": 7000175,
+    "sentence": "「ともに、トゥルールートを目指してアフターライブ」に参加",
+    "releaseConditionType": "stamp_id_gl",
+    "releaseConditionTypeId": 929
   },
   {
     "id": 9980001,
