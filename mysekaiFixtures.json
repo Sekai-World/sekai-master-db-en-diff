@@ -34640,6 +34640,162 @@
     "assetbundleName": "mdl_pas126_fixture_doll3large"
   },
   {
+    "id": 1099,
+    "mysekaiFixtureType": "normal",
+    "name": "Christmas Tree",
+    "pronunciation": "christmastree",
+    "flavorText": "Christmas Tree",
+    "seq": 30023001,
+    "gridSize": {
+      "width": 6,
+      "depth": 6,
+      "height": 10
+    },
+    "mysekaiFixtureMainGenreId": 2,
+    "mysekaiFixtureSubGenreId": 7,
+    "mysekaiFixtureHandleType": "none",
+    "mysekaiSettableSiteType": "any",
+    "mysekaiSettableLayoutType": "floor",
+    "mysekaiFixturePutType": "none",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 2,
+    "mysekaiFixtureTagGroup": {
+      "id": 1099,
+      "mysekaiFixtureTagId1": 11002,
+      "mysekaiFixtureTagId2": 93
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0023_fixture_tree1"
+  },
+  {
+    "id": 1100,
+    "mysekaiFixtureType": "normal",
+    "name": "Christmas Sleigh",
+    "pronunciation": "christmassleigh",
+    "flavorText": "Christmas Sleigh",
+    "seq": 30023002,
+    "gridSize": {
+      "width": 2,
+      "depth": 5,
+      "height": 4
+    },
+    "mysekaiFixtureMainGenreId": 2,
+    "mysekaiFixtureSubGenreId": 9,
+    "mysekaiFixtureHandleType": "none",
+    "mysekaiSettableSiteType": "any",
+    "mysekaiSettableLayoutType": "floor",
+    "mysekaiFixturePutType": "none",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 2,
+    "mysekaiFixtureTagGroup": {
+      "id": 1100,
+      "mysekaiFixtureTagId1": 11003,
+      "mysekaiFixtureTagId2": 93
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0023_fixture_sled1"
+  },
+  {
+    "id": 1101,
+    "mysekaiFixtureType": "normal",
+    "name": "Christmas Presents",
+    "pronunciation": "christmaspresents",
+    "flavorText": "Christmas Presents",
+    "seq": 30023003,
+    "gridSize": {
+      "width": 2,
+      "depth": 2,
+      "height": 2
+    },
+    "mysekaiFixtureMainGenreId": 3,
+    "mysekaiFixtureSubGenreId": 13,
+    "mysekaiFixtureHandleType": "none",
+    "mysekaiSettableSiteType": "any",
+    "mysekaiSettableLayoutType": "floor",
+    "mysekaiFixturePutType": "put_target",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 1,
+    "mysekaiFixtureTagGroup": {
+      "id": 1101,
+      "mysekaiFixtureTagId1": 11004,
+      "mysekaiFixtureTagId2": 93
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0023_fixture_box1"
+  },
+  {
+    "id": 1102,
+    "mysekaiFixtureType": "normal",
+    "name": "Christmas Wreath",
+    "pronunciation": "christmaswreath",
+    "flavorText": "Christmas Wreath",
+    "seq": 30023004,
+    "gridSize": {
+      "width": 2,
+      "depth": 1,
+      "height": 2
+    },
+    "mysekaiFixtureMainGenreId": 4,
+    "mysekaiFixtureSubGenreId": 14,
+    "mysekaiFixtureHandleType": "none",
+    "mysekaiSettableSiteType": "room",
+    "mysekaiSettableLayoutType": "wall",
+    "mysekaiFixturePutType": "none",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 1,
+    "mysekaiFixtureTagGroup": {
+      "id": 1102,
+      "mysekaiFixtureTagId1": 11005,
+      "mysekaiFixtureTagId2": 93
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0023_fixture_lease1"
+  },
+  {
+    "id": 1103,
+    "mysekaiFixtureType": "normal",
+    "name": "Christmas Lights",
+    "pronunciation": "christmaslights",
+    "flavorText": "Christmas Lights",
+    "seq": 30023005,
+    "gridSize": {
+      "width": 5,
+      "depth": 1,
+      "height": 4
+    },
+    "mysekaiFixtureMainGenreId": 4,
+    "mysekaiFixtureSubGenreId": 14,
+    "mysekaiFixtureHandleType": "light",
+    "mysekaiSettableSiteType": "room",
+    "mysekaiSettableLayoutType": "wall",
+    "mysekaiFixturePutType": "none",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 8,
+    "mysekaiFixtureTagGroup": {
+      "id": 1103,
+      "mysekaiFixtureTagId1": 11006,
+      "mysekaiFixtureTagId2": 93,
+      "mysekaiFixtureTagId3": 70
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0023_fixture_garland1"
+  },
+  {
     "id": 1140,
     "mysekaiFixtureType": "normal",
     "name": "Hello Kitty's Piano",
