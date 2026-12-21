@@ -79195,5 +79195,1045 @@
         "resourceBoxId": 8001
       }
     ]
+  },
+  {
+    "id": 4165,
+    "seq": 4165,
+    "eventId": 190,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 6,
+    "requirement1": 1,
+    "sentence": "Clear a show with Haruka Kiritani.",
+    "rewards": [
+      {
+        "id": 10003082,
+        "missionType": "event_mission",
+        "missionId": 4165,
+        "seq": 1,
+        "resourceBoxId": 200001
+      }
+    ]
+  },
+  {
+    "id": 4166,
+    "seq": 4166,
+    "eventId": 190,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 6,
+    "requirement1": 2,
+    "sentence": "Clear 2 shows with Haruka Kiritani.",
+    "rewards": [
+      {
+        "id": 10003083,
+        "missionType": "event_mission",
+        "missionId": 4166,
+        "seq": 1,
+        "resourceBoxId": 200004
+      }
+    ]
+  },
+  {
+    "id": 4167,
+    "seq": 4167,
+    "eventId": 190,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 6,
+    "requirement1": 3,
+    "sentence": "Clear 3 shows with Haruka Kiritani.",
+    "rewards": [
+      {
+        "id": 10003084,
+        "missionType": "event_mission",
+        "missionId": 4167,
+        "seq": 1,
+        "resourceBoxId": 200002
+      }
+    ]
+  },
+  {
+    "id": 4168,
+    "seq": 4168,
+    "eventId": 190,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_bonus",
+    "requirement1": 10,
+    "sentence": "Use 10 Bonus Energy.",
+    "rewards": [
+      {
+        "id": 10003085,
+        "missionType": "event_mission",
+        "missionId": 4168,
+        "seq": 1,
+        "resourceBoxId": 200003
+      }
+    ]
+  },
+  {
+    "id": 4169,
+    "seq": 4169,
+    "eventId": 190,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song.",
+    "rewards": [
+      {
+        "id": 10003086,
+        "missionType": "event_mission",
+        "missionId": 4169,
+        "seq": 1,
+        "resourceBoxId": 200005
+      }
+    ]
+  },
+  {
+    "id": 4170,
+    "seq": 4170,
+    "eventId": 190,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "clear_all_daily_mission",
+    "requirement1": 5,
+    "sentence": "Clear all Daily Missions.",
+    "rewards": [
+      {
+        "id": 10003087,
+        "missionType": "event_mission",
+        "missionId": 4170,
+        "seq": 1,
+        "resourceBoxId": 200006
+      }
+    ]
+  },
+  {
+    "id": 4171,
+    "seq": 4171,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 6,
+    "requirement1": 10,
+    "sentence": "Clear 10 shows with Haruka Kiritani.",
+    "rewards": [
+      {
+        "id": 10003088,
+        "missionType": "event_mission",
+        "missionId": 4171,
+        "seq": 1,
+        "resourceBoxId": 200007
+      }
+    ]
+  },
+  {
+    "id": 4172,
+    "seq": 4172,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 6,
+    "requirement1": 20,
+    "sentence": "Clear 20 shows with Haruka Kiritani.",
+    "rewards": [
+      {
+        "id": 10003089,
+        "missionType": "event_mission",
+        "missionId": 4172,
+        "seq": 1,
+        "resourceBoxId": 200008
+      }
+    ]
+  },
+  {
+    "id": 4173,
+    "seq": 4173,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_bonus",
+    "requirement1": 50,
+    "sentence": "Use 50 Bonus Energy.",
+    "rewards": [
+      {
+        "id": 10003090,
+        "missionType": "event_mission",
+        "missionId": 4173,
+        "seq": 1,
+        "resourceBoxId": 200009
+      }
+    ]
+  },
+  {
+    "id": 4174,
+    "seq": 4174,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_bonus",
+    "requirement1": 100,
+    "sentence": "Use 100 Bonus Energy.",
+    "rewards": [
+      {
+        "id": 10003091,
+        "missionType": "event_mission",
+        "missionId": 4174,
+        "seq": 1,
+        "resourceBoxId": 200010
+      }
+    ]
+  },
+  {
+    "id": 4175,
+    "seq": 4175,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_bonus_perfect",
+    "requirement1": 1,
+    "sentence": "Clear a show with 100% or higher Event Bonus by the end of the event. ",
+    "rewards": [
+      {
+        "id": 10003092,
+        "missionType": "event_mission",
+        "missionId": 4175,
+        "seq": 1,
+        "resourceBoxId": 200011
+      }
+    ]
+  },
+  {
+    "id": 4176,
+    "seq": 4176,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_bonus_perfect",
+    "requirement1": 5,
+    "sentence": "Clear 5 shows with 100% or higher Event Bonus by the end of the event. ",
+    "rewards": [
+      {
+        "id": 10003093,
+        "missionType": "event_mission",
+        "missionId": 4176,
+        "seq": 1,
+        "resourceBoxId": 200012
+      }
+    ]
+  },
+  {
+    "id": 4177,
+    "seq": 4177,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_bonus_perfect",
+    "requirement1": 10,
+    "sentence": "Clear 10 shows with 100% or higher Event Bonus by the end of the event.",
+    "rewards": [
+      {
+        "id": 10003094,
+        "missionType": "event_mission",
+        "missionId": 4177,
+        "seq": 1,
+        "resourceBoxId": 200017
+      }
+    ]
+  },
+  {
+    "id": 4178,
+    "seq": 4178,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_mission",
+    "requirement1": 10,
+    "sentence": "Clear 10 Event Missions.",
+    "rewards": [
+      {
+        "id": 10003095,
+        "missionType": "event_mission",
+        "missionId": 4178,
+        "seq": 1,
+        "resourceBoxId": 200013
+      }
+    ]
+  },
+  {
+    "id": 4179,
+    "seq": 4179,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_mission",
+    "requirement1": 20,
+    "sentence": "Clear 20 Event Missions.",
+    "rewards": [
+      {
+        "id": 10003096,
+        "missionType": "event_mission",
+        "missionId": 4179,
+        "seq": 1,
+        "resourceBoxId": 200014
+      }
+    ]
+  },
+  {
+    "id": 4180,
+    "seq": 4180,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_mission",
+    "requirement1": 30,
+    "sentence": "Clear 30 Event Missions.",
+    "rewards": [
+      {
+        "id": 10003097,
+        "missionType": "event_mission",
+        "missionId": 4180,
+        "seq": 1,
+        "resourceBoxId": 200017
+      }
+    ]
+  },
+  {
+    "id": 4181,
+    "seq": 4181,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit_easy",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song on EASY.",
+    "rewards": [
+      {
+        "id": 10003098,
+        "missionType": "event_mission",
+        "missionId": 4181,
+        "seq": 1,
+        "resourceBoxId": 200015
+      }
+    ]
+  },
+  {
+    "id": 4182,
+    "seq": 4182,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit_normal",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song on NORMAL.",
+    "rewards": [
+      {
+        "id": 10003099,
+        "missionType": "event_mission",
+        "missionId": 4182,
+        "seq": 1,
+        "resourceBoxId": 200016
+      }
+    ]
+  },
+  {
+    "id": 4183,
+    "seq": 4183,
+    "eventId": 190,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit_hard",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song on HARD.",
+    "rewards": [
+      {
+        "id": 10003100,
+        "missionType": "event_mission",
+        "missionId": 4183,
+        "seq": 1,
+        "resourceBoxId": 200017
+      }
+    ]
+  },
+  {
+    "id": 4184,
+    "seq": 4184,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_clear_daily",
+    "requirement1": 9,
+    "sentence": "Clear a show on 9 separate days.",
+    "rewards": [
+      {
+        "id": 10003101,
+        "missionType": "event_mission",
+        "missionId": 4184,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4185,
+    "seq": 4185,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "any_live_clear",
+    "requirement1": 50,
+    "sentence": "Clear 50 shows.",
+    "rewards": [
+      {
+        "id": 10003102,
+        "missionType": "event_mission",
+        "missionId": 4185,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4186,
+    "seq": 4186,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_clear_full_combo",
+    "requirement1": 10,
+    "sentence": "Achieve a Full Combo 10 times.",
+    "rewards": [
+      {
+        "id": 10003103,
+        "missionType": "event_mission",
+        "missionId": 4186,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4187,
+    "seq": 4187,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_clear_different_music",
+    "requirement1": 10,
+    "requirement2": 1,
+    "sentence": "Clear shows with 10 different songs.",
+    "rewards": [
+      {
+        "id": 10003104,
+        "missionType": "event_mission",
+        "missionId": 4187,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4188,
+    "seq": 4188,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "read_last_event_story_episode",
+    "requirement1": 1,
+    "sentence": "View episode 8 of the Event Story for This Story Continues With Hope.",
+    "rewards": [
+      {
+        "id": 10003105,
+        "missionType": "event_mission",
+        "missionId": 4188,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4189,
+    "seq": 4189,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "consume_event_item",
+    "requirement1": 20000,
+    "sentence": "Trade 20,000 Event Tokens at the This Story Continues With Hope Event Exchange.",
+    "rewards": [
+      {
+        "id": 10003106,
+        "missionType": "event_mission",
+        "missionId": 4189,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4190,
+    "seq": 4190,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "join_virtual_live",
+    "requirement1": 1,
+    "sentence": "Join the This Story Continues With Hope After Show.",
+    "rewards": [
+      {
+        "id": 10003107,
+        "missionType": "event_mission",
+        "missionId": 4190,
+        "seq": 1,
+        "resourceBoxId": 8002
+      }
+    ]
+  },
+  {
+    "id": 4191,
+    "seq": 4191,
+    "eventId": 190,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "complete_selectable_reward",
+    "eventMissionType": "achieve_bonus_mission",
+    "requirement1": 7,
+    "eventMissionSelectableRewardGroupId": 1,
+    "sentence": "Clear all 7 missions.",
+    "rewards": [
+      {
+        "id": 10003108,
+        "missionType": "event_mission",
+        "missionId": 4191,
+        "seq": 1,
+        "resourceBoxId": 8001
+      }
+    ]
+  },
+  {
+    "id": 4192,
+    "seq": 4192,
+    "eventId": 191,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 5,
+    "requirement1": 1,
+    "sentence": "Clear a show with Minori Hanasato.",
+    "rewards": [
+      {
+        "id": 10003109,
+        "missionType": "event_mission",
+        "missionId": 4192,
+        "seq": 1,
+        "resourceBoxId": 200001
+      }
+    ]
+  },
+  {
+    "id": 4193,
+    "seq": 4193,
+    "eventId": 191,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 5,
+    "requirement1": 2,
+    "sentence": "Clear 2 shows with Minori Hanasato.",
+    "rewards": [
+      {
+        "id": 10003110,
+        "missionType": "event_mission",
+        "missionId": 4193,
+        "seq": 1,
+        "resourceBoxId": 200004
+      }
+    ]
+  },
+  {
+    "id": 4194,
+    "seq": 4194,
+    "eventId": 191,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 5,
+    "requirement1": 3,
+    "sentence": "Clear 3 shows with Minori Hanasato.",
+    "rewards": [
+      {
+        "id": 10003111,
+        "missionType": "event_mission",
+        "missionId": 4194,
+        "seq": 1,
+        "resourceBoxId": 200002
+      }
+    ]
+  },
+  {
+    "id": 4195,
+    "seq": 4195,
+    "eventId": 191,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_bonus",
+    "requirement1": 10,
+    "sentence": "Use 10 Bonus Energy.",
+    "rewards": [
+      {
+        "id": 10003112,
+        "missionType": "event_mission",
+        "missionId": 4195,
+        "seq": 1,
+        "resourceBoxId": 200003
+      }
+    ]
+  },
+  {
+    "id": 4196,
+    "seq": 4196,
+    "eventId": 191,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song.",
+    "rewards": [
+      {
+        "id": 10003113,
+        "missionType": "event_mission",
+        "missionId": 4196,
+        "seq": 1,
+        "resourceBoxId": 200005
+      }
+    ]
+  },
+  {
+    "id": 4197,
+    "seq": 4197,
+    "eventId": 191,
+    "eventMissionCategory": "daily",
+    "achieveMissionType": "normal",
+    "eventMissionType": "clear_all_daily_mission",
+    "requirement1": 5,
+    "sentence": "Clear all Daily Missions.",
+    "rewards": [
+      {
+        "id": 10003114,
+        "missionType": "event_mission",
+        "missionId": 4197,
+        "seq": 1,
+        "resourceBoxId": 200006
+      }
+    ]
+  },
+  {
+    "id": 4198,
+    "seq": 4198,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 5,
+    "requirement1": 10,
+    "sentence": "Clear 10 shows with Minori Hanasato.",
+    "rewards": [
+      {
+        "id": 10003115,
+        "missionType": "event_mission",
+        "missionId": 4198,
+        "seq": 1,
+        "resourceBoxId": 200007
+      }
+    ]
+  },
+  {
+    "id": 4199,
+    "seq": 4199,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "chara_clear_live",
+    "missionTargetId": 5,
+    "requirement1": 20,
+    "sentence": "Clear 20 shows with Minori Hanasato.",
+    "rewards": [
+      {
+        "id": 10003116,
+        "missionType": "event_mission",
+        "missionId": 4199,
+        "seq": 1,
+        "resourceBoxId": 200008
+      }
+    ]
+  },
+  {
+    "id": 4200,
+    "seq": 4200,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_bonus",
+    "requirement1": 50,
+    "sentence": "Use 50 Bonus Energy.",
+    "rewards": [
+      {
+        "id": 10003117,
+        "missionType": "event_mission",
+        "missionId": 4200,
+        "seq": 1,
+        "resourceBoxId": 200009
+      }
+    ]
+  },
+  {
+    "id": 4201,
+    "seq": 4201,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_bonus",
+    "requirement1": 100,
+    "sentence": "Use 100 Bonus Energy.",
+    "rewards": [
+      {
+        "id": 10003118,
+        "missionType": "event_mission",
+        "missionId": 4201,
+        "seq": 1,
+        "resourceBoxId": 200010
+      }
+    ]
+  },
+  {
+    "id": 4202,
+    "seq": 4202,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_bonus_perfect",
+    "requirement1": 1,
+    "sentence": "Clear a show with 100% or higher Event Bonus by the end of the event. ",
+    "rewards": [
+      {
+        "id": 10003119,
+        "missionType": "event_mission",
+        "missionId": 4202,
+        "seq": 1,
+        "resourceBoxId": 200011
+      }
+    ]
+  },
+  {
+    "id": 4203,
+    "seq": 4203,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_bonus_perfect",
+    "requirement1": 5,
+    "sentence": "Clear 5 shows with 100% or higher Event Bonus by the end of the event. ",
+    "rewards": [
+      {
+        "id": 10003120,
+        "missionType": "event_mission",
+        "missionId": 4203,
+        "seq": 1,
+        "resourceBoxId": 200012
+      }
+    ]
+  },
+  {
+    "id": 4204,
+    "seq": 4204,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_bonus_perfect",
+    "requirement1": 10,
+    "sentence": "Clear 10 shows with 100% or higher Event Bonus by the end of the event.",
+    "rewards": [
+      {
+        "id": 10003121,
+        "missionType": "event_mission",
+        "missionId": 4204,
+        "seq": 1,
+        "resourceBoxId": 200017
+      }
+    ]
+  },
+  {
+    "id": 4205,
+    "seq": 4205,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_mission",
+    "requirement1": 10,
+    "sentence": "Clear 10 Event Missions.",
+    "rewards": [
+      {
+        "id": 10003122,
+        "missionType": "event_mission",
+        "missionId": 4205,
+        "seq": 1,
+        "resourceBoxId": 200013
+      }
+    ]
+  },
+  {
+    "id": 4206,
+    "seq": 4206,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_mission",
+    "requirement1": 20,
+    "sentence": "Clear 20 Event Missions.",
+    "rewards": [
+      {
+        "id": 10003123,
+        "missionType": "event_mission",
+        "missionId": 4206,
+        "seq": 1,
+        "resourceBoxId": 200014
+      }
+    ]
+  },
+  {
+    "id": 4207,
+    "seq": 4207,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "event_mission",
+    "requirement1": 30,
+    "sentence": "Clear 30 Event Missions.",
+    "rewards": [
+      {
+        "id": 10003124,
+        "missionType": "event_mission",
+        "missionId": 4207,
+        "seq": 1,
+        "resourceBoxId": 200017
+      }
+    ]
+  },
+  {
+    "id": 4208,
+    "seq": 4208,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit_easy",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song on EASY.",
+    "rewards": [
+      {
+        "id": 10003125,
+        "missionType": "event_mission",
+        "missionId": 4208,
+        "seq": 1,
+        "resourceBoxId": 200015
+      }
+    ]
+  },
+  {
+    "id": 4209,
+    "seq": 4209,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit_normal",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song on NORMAL.",
+    "rewards": [
+      {
+        "id": 10003126,
+        "missionType": "event_mission",
+        "missionId": 4209,
+        "seq": 1,
+        "resourceBoxId": 200016
+      }
+    ]
+  },
+  {
+    "id": 4210,
+    "seq": 4210,
+    "eventId": 191,
+    "eventMissionCategory": "achieve",
+    "achieveMissionType": "normal",
+    "eventMissionType": "music_clear_unit_hard",
+    "requirement1": 1,
+    "sentence": "Clear a MORE MORE JUMP! song on HARD.",
+    "rewards": [
+      {
+        "id": 10003127,
+        "missionType": "event_mission",
+        "missionId": 4210,
+        "seq": 1,
+        "resourceBoxId": 200017
+      }
+    ]
+  },
+  {
+    "id": 4211,
+    "seq": 4211,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_clear_daily",
+    "requirement1": 10,
+    "sentence": "Clear a show on 10 separate days.",
+    "rewards": [
+      {
+        "id": 10003128,
+        "missionType": "event_mission",
+        "missionId": 4211,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4212,
+    "seq": 4212,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "any_live_clear",
+    "requirement1": 50,
+    "sentence": "Clear 50 shows.",
+    "rewards": [
+      {
+        "id": 10003129,
+        "missionType": "event_mission",
+        "missionId": 4212,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4213,
+    "seq": 4213,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_clear_full_combo",
+    "requirement1": 10,
+    "sentence": "Achieve a Full Combo 10 times.",
+    "rewards": [
+      {
+        "id": 10003130,
+        "missionType": "event_mission",
+        "missionId": 4213,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4214,
+    "seq": 4214,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "live_clear_different_music",
+    "requirement1": 10,
+    "requirement2": 1,
+    "sentence": "Clear shows with 10 different songs.",
+    "rewards": [
+      {
+        "id": 10003131,
+        "missionType": "event_mission",
+        "missionId": 4214,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4215,
+    "seq": 4215,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "read_last_event_story_episode",
+    "requirement1": 1,
+    "sentence": "View episode 8 of the Event Story for A Prayer Dance for the New Year.",
+    "rewards": [
+      {
+        "id": 10003132,
+        "missionType": "event_mission",
+        "missionId": 4215,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4216,
+    "seq": 4216,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "consume_event_item",
+    "requirement1": 20000,
+    "sentence": "Trade 20,000 Event Tokens at the A Prayer Dance for the New Year Event Exchange.",
+    "rewards": [
+      {
+        "id": 10003133,
+        "missionType": "event_mission",
+        "missionId": 4216,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4217,
+    "seq": 4217,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "normal",
+    "eventMissionType": "join_virtual_live",
+    "requirement1": 1,
+    "sentence": "Join the A Prayer Dance for the New Year After Show.",
+    "rewards": [
+      {
+        "id": 10003134,
+        "missionType": "event_mission",
+        "missionId": 4217,
+        "seq": 1,
+        "resourceBoxId": 8003
+      }
+    ]
+  },
+  {
+    "id": 4218,
+    "seq": 4218,
+    "eventId": 191,
+    "eventMissionCategory": "bonus",
+    "achieveMissionType": "complete_selectable_reward",
+    "eventMissionType": "achieve_bonus_mission",
+    "requirement1": 7,
+    "eventMissionSelectableRewardGroupId": 1,
+    "sentence": "Clear all 7 missions.",
+    "rewards": [
+      {
+        "id": 10003135,
+        "missionType": "event_mission",
+        "missionId": 4218,
+        "seq": 1,
+        "resourceBoxId": 8001
+      }
+    ]
   }
 ]

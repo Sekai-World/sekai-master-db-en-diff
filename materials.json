@@ -1420,6 +1420,14 @@
     "materialType": "birthday_party_delivery"
   },
   {
+    "id": 177,
+    "seq": 30004,
+    "name": "Yellow-Green Festivity Dewdrops",
+    "flavorText": "Dewdrops used to grow Shiho's Celebration Flowers.\n*Can only be used in the 2027 birthday event.",
+    "canUse": false,
+    "materialType": "birthday_party_delivery"
+  },
+  {
     "id": 179,
     "seq": 30006,
     "name": "Strong Blue Festivity Dewdrops",
@@ -1440,6 +1448,22 @@
     "seq": 30011,
     "name": "Coral Festivity Dewdrops",
     "flavorText": "Dewdrops used to grow Akito's Celebration Flowers.\n*Can only be used in the 2026 birthday event.",
+    "canUse": false,
+    "materialType": "birthday_party_delivery"
+  },
+  {
+    "id": 195,
+    "seq": 30022,
+    "name": "Orange Festivity Dewdrops",
+    "flavorText": "Dewdrops used to grow Rin's Celebration Flowers.\n*Can only be used in the 2026 anniversary event.",
+    "canUse": false,
+    "materialType": "birthday_party_delivery"
+  },
+  {
+    "id": 196,
+    "seq": 30023,
+    "name": "Yellow Festivity Dewdrops",
+    "flavorText": "Dewdrops used to grow Len's Celebration Flowers.\n*Can only be used in the 2026 anniversary event.",
     "canUse": false,
     "materialType": "birthday_party_delivery"
   },
@@ -1564,6 +1588,86 @@
     "materialType": "common"
   },
   {
+    "id": 216,
+    "seq": 10624,
+    "name": "Mark of Luck",
+    "flavorText": "A slip of paper imbued with energy that attracts luck. Used to enhance the power of a White Talisman of Luck.\nExpiry Date: Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 217,
+    "seq": 10625,
+    "name": "Mark of Wealth",
+    "flavorText": "A slip of paper imbued with energy that attracts wealth. Used to enhance the power of a White Talisman of Wealth.\nExpiry Date: Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 218,
+    "seq": 10626,
+    "name": "White Talisman of Luck",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 219,
+    "seq": 10627,
+    "name": "White Talisman of Luck (Blue)",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 220,
+    "seq": 10628,
+    "name": "White Talisman of Luck (Red)",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 221,
+    "seq": 10629,
+    "name": "White Talisman of Luck (Purple)",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 222,
+    "seq": 10630,
+    "name": "White Talisman of Wealth",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 223,
+    "seq": 10631,
+    "name": "White Talisman of Wealth (Blue)",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 224,
+    "seq": 10632,
+    "name": "White Talisman of Wealth (Red)",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
+    "id": 225,
+    "seq": 10633,
+    "name": "White Talisman of Wealth (Purple)",
+    "flavorText": "Can be traded for Gacha Tickets in the Shrine of Blessings.\nExchange Period: Jan. 11, 2027 12:00 PM (PT) - Jan. 31, 2027 11:59 AM (PT)",
+    "canUse": false,
+    "materialType": "common"
+  },
+  {
     "id": 1000001,
     "seq": 1000001,
     "name": "4★ Select Voucher",
@@ -1650,5 +1754,13 @@
     "flavorText": "Can be traded for Global Original Costumes in the Voucher Exchange menu.",
     "canUse": false,
     "materialType": "costume_ticket_gl"
+  },
+  {
+    "id": 1000018,
+    "seq": 1000018,
+    "name": "Beginner's Limited 4★ Miku Voucher",
+    "flavorText": "Can be traded for a 4★ Hatsune Miku Character in the Voucher Exchange.",
+    "canUse": false,
+    "materialType": "card_ticket"
   }
 ]

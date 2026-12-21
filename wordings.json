@@ -1136,8 +1136,16 @@
     "value": "Taking photo..."
   },
   {
+    "wordingKey": "MSG_CREATE_CUSTOM_ROOM_TITLE",
+    "value": "Create Custom Room"
+  },
+  {
     "wordingKey": "MSG_CREATE_PRIVATE_ROOM",
     "value": "Create Private Room for\n{0}?"
+  },
+  {
+    "wordingKey": "MSG_CREATE_PRIVATE_ROOM_TITLE",
+    "value": "Create Private Room"
   },
   {
     "wordingKey": "MSG_CREATE_VIRTUAL_LIVE_PRIVATE_ROOM",
@@ -1278,6 +1286,10 @@
   {
     "wordingKey": "MSG_DEFERRED_PURCHASE",
     "value": "Purchases will be reflected on the Shop screen after payment has been completed. It may take some time for the purchases to be reflected."
+  },
+  {
+    "wordingKey": "MSG_DIFFICULTY_SELECTION_ERROR",
+    "value": "Difficulty must be selected. Unable to create room."
   },
   {
     "wordingKey": "MSG_DISCONNECT_LEFT_ROOM",
@@ -1849,7 +1861,7 @@
   },
   {
     "wordingKey": "MSG_GIFT_SELECT_CONFIRM",
-    "value": "Select this item?\n<color=#ff5599>*You can change your item as many times as you like before pulling from the Gacha.<\/color>"
+    "value": "Select the following item?\n<color=#ff3366>*You can change your item as many times as you like before pulling\n from the Gacha.<\/color>"
   },
   {
     "wordingKey": "MSG_GIFT_SELECT_INDUCTION",
@@ -2112,6 +2124,10 @@
     "value": "No Show Missions currently available."
   },
   {
+    "wordingKey": "MSG_LIVE_PLAYER_INFO_SETTING",
+    "value": "Display Players"
+  },
+  {
     "wordingKey": "MSG_LIVE_RESULT_EVENT_MAINTENANCE",
     "value": "Unable to acquire Event Points and Event Tokens as the current event is under maintenance.\nPlease check the in-game announcement for details."
   },
@@ -2341,11 +2357,11 @@
   },
   {
     "wordingKey": "MSG_MULTIPLAY_ERROR_LACK_POWER",
-    "value": "Insufficient Total."
+    "value": "Unable to join the specified room."
   },
   {
     "wordingKey": "MSG_MULTIPLAY_ERROR_LACK_POWER_WITH_ERROR_CODE",
-    "value": "Insufficient Total. ({0})"
+    "value": "Unable to join the specified room. ({0})"
   },
   {
     "wordingKey": "MSG_MULTIPLAY_ERROR_NOTFOUND",
@@ -2390,6 +2406,10 @@
   {
     "wordingKey": "MSG_MULTI_LIVE_RESULT_ADJUST_SCORE_BY_DISCONNECTED_USER",
     "value": "Score Rank adjusted to account for disconnected player."
+  },
+  {
+    "wordingKey": "MSG_MULTI_MUSIC_SELECTING_OWNER",
+    "value": "Host currently selecting a song..."
   },
   {
     "wordingKey": "MSG_MULTI_MUSIC_SELECTING_PLAYER",
@@ -2520,12 +2540,44 @@
     "value": "New leaves have sprouted to harvest from."
   },
   {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_HOME_LAYOUT_COST_TITLE",
+    "value": "Layout Capacity (Yard)"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_HOME_LAYOUT_COST_UP",
+    "value": "Yard layout capacity has been increased."
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_FIXTURE_JOINT_RELEASE_PUT_LIMIT",
     "value": "You can now place more <color=#ff5599>fences and paths<\/color>."
   },
   {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_MYROOM_LAYOUT_COST",
+    "value": "{0} each"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_MYROOM_LAYOUT_COST_TITLE",
+    "value": "Layout Capacity (Room)"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_MYROOM_LAYOUT_COST_UP",
+    "value": "Room layout capacity has been increased."
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_PUT_COST",
+    "value": "{0} (1st) \/ {1} (2nd+)"
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_PUT_COST_LIMIT_OVER",
+    "value": "Layout capacity exceeded. Unable to place this furniture."
+  },
+  {
     "wordingKey": "MSG_MYSEKAI_FIXTURE_RELEASE_PUT_LIMIT",
     "value": "You can now place more <color=#ff5599>furniture<\/color>."
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_FIXTURE_SINGLE_PUT_COST",
+    "value": "{0} (1st)"
   },
   {
     "wordingKey": "MSG_MYSEKAI_GATE_CHANGE_INTERVAL_FORMAT",
@@ -2742,6 +2794,10 @@
   {
     "wordingKey": "MSG_MYSEKAI_JOIN_ERROR",
     "value": "You can't visit this player's MYSEKAI right now.\nThe number of visitors is at capacity."
+  },
+  {
+    "wordingKey": "MSG_MYSEKAI_LAYOUT_COST",
+    "value": "Layout Capacity"
   },
   {
     "wordingKey": "MSG_MYSEKAI_LAYOUT_EDIT_PLANNING_COUNT",
@@ -3460,6 +3516,18 @@
     "value": "You will receive a prize of one or more items for each pull. *Prizes will be randomly selected on the Gacha results screen. *Prizes are pulled one at a time based on existing drop rates. The drop rates therefore do not mean that, for example, items with a drop rate of 1% are guaranteed to appear once every 100 pulls. "
   },
   {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_11",
+    "value": "You will receive a prize of one or more items for each pull.\n\n*Prizes will be randomly selected on the Gacha results screen.\n*Prizes are pulled one at a time based on existing drop rates. The drop rates therefore do not mean that, for example, items with a drop rate of 1% are guaranteed to appear once every 100 pulls."
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_12",
+    "value": "You will receive a prize of one or more items for each pull.\n\n*Prizes will be randomly selected on the Gacha results screen.\n*Prizes are pulled one at a time based on existing drop rates. The drop rates therefore do not mean that, for example, items with a drop rate of 1% are guaranteed to appear once every 100 pulls."
+  },
+  {
+    "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_13",
+    "value": "You will receive a prize of one or more items for each pull.\n\n*Prizes will be randomly selected on the Gacha results screen.\n*Prizes are pulled one at a time based on existing drop rates. The drop rates therefore do not mean that, for example, items with a drop rate of 1% are guaranteed to appear once every 100 pulls."
+  },
+  {
     "wordingKey": "MSG_PRIZE_GIFT_DESCRIPTION_2",
     "value": "You will receive a prize of one or more items for each pull.\n\n *Prizes will be randomly selected on the Gacha results screen.\n *Prizes are pulled one at a time based on existing drop rates. The drop rates therefore do not mean that, for example, items with a drop rate of 1% are guaranteed to appear once every 100 pulls.\n *One of the prizes is a 2026 New Year Bloom Festival Gacha Ticket. These tickets can only be used in the 2026 New Year Bloom Festival Gacha. Please note that once that Gacha ends, you will no longer be able to use any 2026 New Year Bloom Festival Gacha Tickets.\n *One of the prizes is a 2026 New Year's Free Gacha Ticket. These tickets can only be used in the 2026 New Year's Free Gacha. Please note that once that Gacha ends, you will no longer be able to use any 2026 New Year's Free Gacha Tickets."
   },
@@ -3504,8 +3572,24 @@
     "value": "Select Title Rank to display."
   },
   {
+    "wordingKey": "MSG_PUBLISH_FREE_MATCH",
+    "value": "Open room for a random match and allow other players to join?"
+  },
+  {
+    "wordingKey": "MSG_PUBLISH_FREE_ROOM",
+    "value": "Open to General Room and allow other players to join?"
+  },
+  {
     "wordingKey": "MSG_PUBLISH_ROOM",
     "value": "Open room and allow other players to join?"
+  },
+  {
+    "wordingKey": "MSG_PUBLISH_VETERAN_MATCH",
+    "value": "Open room for a veteran match and allow other players to join?"
+  },
+  {
+    "wordingKey": "MSG_PUBLISH_VETERAN_ROOM",
+    "value": "Open to Pro Room and allow other players to join?"
   },
   {
     "wordingKey": "MSG_PURCHASE_LIMIT",
@@ -3828,12 +3912,20 @@
     "value": "Play another show with players\nin the private room?"
   },
   {
+    "wordingKey": "MSG_RE_LIVE_CUSTOM_CURRENT_MEMBER",
+    "value": "Play another show with players\nin the custom room?"
+  },
+  {
     "wordingKey": "MSG_RE_SPIN",
     "value": "Pull Again"
   },
   {
     "wordingKey": "MSG_ROOM_DISBANDED_NOT_PENALTY",
     "value": "Room disbanded.\nNo penalties will be given for this disconnection."
+  },
+  {
+    "wordingKey": "MSG_RULE_SETTING_ONLY_OWNER",
+    "value": "*Only the host can change the rules."
   },
   {
     "wordingKey": "MSG_SALE_COSTUME_SHOP",
@@ -4230,6 +4322,10 @@
   {
     "wordingKey": "MSG_TOTAL_LIVE_POINT",
     "value": "Total Monthly Show Pts♪"
+  },
+  {
+    "wordingKey": "MSG_TOTAL_POWER_SETTING_ERROR",
+    "value": "The minimum amount cannot be set higher than the maximum amount.\nUnable to create room."
   },
   {
     "wordingKey": "MSG_TOURNAMENT_LIVE_FAILED",
@@ -6108,6 +6204,10 @@
     "value": "Preview"
   },
   {
+    "wordingKey": "WORD_CHECK_RULE",
+    "value": "Confirm Rules"
+  },
+  {
     "wordingKey": "WORD_CHEERFULCARNIVAL_HOLDING_PERIOD",
     "value": "{0:00}-{1:00}"
   },
@@ -6855,6 +6955,10 @@
   {
     "wordingKey": "WORD_CUSTOM_PROFILE_TEXT_SIZE_LABEL",
     "value": "Text Size"
+  },
+  {
+    "wordingKey": "WORD_CUSTOM_ROOM_EN",
+    "value": "CUSTOM ROOM"
   },
   {
     "wordingKey": "WORD_CUTIN_EFFECT",
@@ -7797,6 +7901,10 @@
     "value": "Furniture Details"
   },
   {
+    "wordingKey": "WORD_FIXTURE_LAYOUT_COST",
+    "value": "Capacity Used"
+  },
+  {
     "wordingKey": "WORD_FIXTURE_POSSESSION",
     "value": "Carry More Furniture"
   },
@@ -7871,6 +7979,10 @@
   {
     "wordingKey": "WORD_FREE_LIVE",
     "value": "Solo Show"
+  },
+  {
+    "wordingKey": "WORD_FREE_ROOM_ENGLISH",
+    "value": "FREE ROOM"
   },
   {
     "wordingKey": "WORD_FREND_SORT_TITLE",
@@ -8365,6 +8477,10 @@
     "value": "Crew Area"
   },
   {
+    "wordingKey": "WORD_GO_COMMON_RECOMMEND_GL",
+    "value": "Go"
+  },
+  {
     "wordingKey": "WORD_GO_COSTUME_LIVE_SHOP",
     "value": "To Costumes"
   },
@@ -8619,6 +8735,10 @@
   {
     "wordingKey": "WORD_HIDE_MUSIC_NAME",
     "value": "???"
+  },
+  {
+    "wordingKey": "WORD_HIDE_ROOM_ID",
+    "value": "-----"
   },
   {
     "wordingKey": "WORD_HIGH_SCORE",
@@ -8965,6 +9085,10 @@
     "value": "Participation Status"
   },
   {
+    "wordingKey": "WORD_JOIN_TOTAL_POWER_SETTING",
+    "value": "Room Restrictions"
+  },
+  {
     "wordingKey": "WORD_JUMP_TO_EXTERNAL_PAYMENT",
     "value": "Jump to external store"
   },
@@ -9229,6 +9353,10 @@
     "value": "Premium\nMission Pass"
   },
   {
+    "wordingKey": "WORD_LIVE_MUSIC_SELECT_SETTING",
+    "value": "Song Selection"
+  },
+  {
     "wordingKey": "WORD_LIVE_NOTE_SETTING",
     "value": "Note Settings"
   },
@@ -9243,6 +9371,14 @@
   {
     "wordingKey": "WORD_LIVE_P",
     "value": "Show Pts"
+  },
+  {
+    "wordingKey": "WORD_LIVE_PLAYER_INFO_OFF",
+    "value": "Off"
+  },
+  {
+    "wordingKey": "WORD_LIVE_PLAYER_INFO_ON",
+    "value": "On"
   },
   {
     "wordingKey": "WORD_LIVE_POINT",
@@ -9267,6 +9403,10 @@
   {
     "wordingKey": "WORD_LIVE_ROTATION_MODE",
     "value": "Invert Y-axis during shows"
+  },
+  {
+    "wordingKey": "WORD_LIVE_SCORE_SETTING",
+    "value": "Scoring"
   },
   {
     "wordingKey": "WORD_LIVE_SETTING",
@@ -9837,6 +9977,10 @@
     "value": "Co-op Show"
   },
   {
+    "wordingKey": "WORD_MULTI_TOTAL_SCORE",
+    "value": "Total Score"
+  },
+  {
     "wordingKey": "WORD_MUSIC",
     "value": "Songs"
   },
@@ -9937,6 +10081,10 @@
     "value": "Song Select"
   },
   {
+    "wordingKey": "WORD_MUSIC_SELECT_ALL_PLAYER",
+    "value": "All Players"
+  },
+  {
     "wordingKey": "WORD_MUSIC_SELECT_BACK",
     "value": "To Song Select"
   },
@@ -9947,6 +10095,10 @@
   {
     "wordingKey": "WORD_MUSIC_SELECT_ORDER",
     "value": "Sort Songs"
+  },
+  {
+    "wordingKey": "WORD_MUSIC_SELECT_OWNER",
+    "value": "Host Only"
   },
   {
     "wordingKey": "WORD_MUSIC_SHOP",
@@ -10119,6 +10271,10 @@
   {
     "wordingKey": "WORD_MYSEKAI_FIXTURE_RELEASE_PUT_LIMIT",
     "value": "Higher Placement Limit"
+  },
+  {
+    "wordingKey": "WORD_MYSEKAI_FIXTURE_TOTAL_PUT_COST",
+    "value": "Layout Capacity"
   },
   {
     "wordingKey": "WORD_MYSEKAI_GATE_CHARACTER_VISIT_COUNT_RATE",
@@ -10389,6 +10545,10 @@
     "value": "999+"
   },
   {
+    "wordingKey": "WORD_MYSEKAI_LAYOUT_COST_ORDER",
+    "value": "Capacity Used"
+  },
+  {
     "wordingKey": "WORD_MYSEKAI_MATERIAL_MAX",
     "value": "9,999+"
   },
@@ -10535,6 +10695,10 @@
   {
     "wordingKey": "WORD_NORMAL_MISSION",
     "value": "Regular Missions"
+  },
+  {
+    "wordingKey": "WORD_NORMAL_SCORE_LIVE_MODE",
+    "value": "Normal Mode"
   },
   {
     "wordingKey": "WORD_NORMAL_VOICE",
@@ -11371,6 +11535,10 @@
   {
     "wordingKey": "WORD_PRIVATE_ROOM",
     "value": "Private Room"
+  },
+  {
+    "wordingKey": "WORD_PRIVATE_ROOM_EN",
+    "value": "PRIVATE ROOM"
   },
   {
     "wordingKey": "WORD_PRIVATE_ROOM_ID",
@@ -12925,6 +13093,10 @@
     "value": "Tap Effect"
   },
   {
+    "wordingKey": "WORD_TECHNICAL_SCORE_LIVE_MODE",
+    "value": "Tournament Mode"
+  },
+  {
     "wordingKey": "WORD_TEMPLATE_LAYOUT",
     "value": "Template"
   },
@@ -12979,6 +13151,10 @@
   {
     "wordingKey": "WORD_TICKET_EXCHANGE_SHOP",
     "value": "Voucher Exchange"
+  },
+  {
+    "wordingKey": "WORD_TILDE",
+    "value": "-"
   },
   {
     "wordingKey": "WORD_TIME_LIMIT_COLLABORATION_AREA",
@@ -13203,6 +13379,14 @@
   {
     "wordingKey": "WORD_TOTAL_POWER_HONOR_BONUS",
     "value": "Title Bonus"
+  },
+  {
+    "wordingKey": "WORD_TOTAL_POWER_NO_LOWER_LIMIT",
+    "value": "MIN"
+  },
+  {
+    "wordingKey": "WORD_TOTAL_POWER_NO_UPPER_LIMIT",
+    "value": "MAX"
   },
   {
     "wordingKey": "WORD_TOTAL_SCORE",
@@ -13455,6 +13639,10 @@
   {
     "wordingKey": "WORD_VALUE_SHOP_NL",
     "value": "Special Promotion"
+  },
+  {
+    "wordingKey": "WORD_VETERAN_ROOM_ENGLISH",
+    "value": "VETERAN ROOM"
   },
   {
     "wordingKey": "WORD_VIRTUAL_COIN",
@@ -13931,6 +14119,14 @@
   {
     "wordingKey": "WORD_WISH_LIST_SELECT_END",
     "value": "Pull Gacha"
+  },
+  {
+    "wordingKey": "WORD_WISH_LIST_TYPE_BLOOM_LIMITED",
+    "value": "Bloom Festival Exclusive"
+  },
+  {
+    "wordingKey": "WORD_WISH_LIST_TYPE_COLORFUL_LIMITED",
+    "value": "Colorful Festival Exclusive"
   },
   {
     "wordingKey": "WORD_WISH_LIST_TYPE_LIMITED",

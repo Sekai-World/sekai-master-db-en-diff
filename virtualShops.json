@@ -6860,6 +6860,45 @@
     "virtualShopDisplayType": "out_of_scope"
   },
   {
+    "id": 315,
+    "seq": 315,
+    "name": "Happy New Year Show",
+    "virtualShopItems": [
+      {
+        "id": 513,
+        "virtualShopId": 315,
+        "virtualShopItemType": "coordinate",
+        "seq": 99815,
+        "resourceBoxId": 408,
+        "costPaidJewel": 1000,
+        "startAt": 1798758000000
+      }
+    ],
+    "virtualShopType": "special_live",
+    "virtualShopDisplayType": "out_of_scope"
+  },
+  {
+    "id": 316,
+    "seq": 316,
+    "name": "2026 Amazake Shop",
+    "virtualShopItems": [
+      {
+        "id": 514,
+        "virtualShopId": 316,
+        "virtualShopItemType": "boost_item",
+        "seq": 299999,
+        "resourceBoxId": 147,
+        "costVirtualCoin": 0,
+        "costJewel": 0,
+        "startAt": 1798758000000,
+        "endAt": 1799708399000,
+        "limitValue": 1
+      }
+    ],
+    "virtualShopType": "other",
+    "virtualShopDisplayType": "out_of_scope"
+  },
+  {
     "id": 317,
     "seq": 317,
     "name": "[It's Back] Sanrio Crossover",
