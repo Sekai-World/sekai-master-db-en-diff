@@ -73208,5 +73208,25 @@
       }
     ],
     "startAt": 1792879200000
+  },
+  {
+    "id": 100028,
+    "shopId": 2,
+    "seq": 995645,
+    "releaseConditionId": 1,
+    "resourceBoxId": 100028,
+    "costs": [
+      {
+        "shopItemId": 100028,
+        "seq": 1,
+        "cost": {
+          "resourceId": 13,
+          "resourceType": "material",
+          "resourceLevel": 0,
+          "quantity": 10
+        }
+      }
+    ],
+    "startAt": 1798239600000
   }
 ]

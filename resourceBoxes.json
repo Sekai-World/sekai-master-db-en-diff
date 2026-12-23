@@ -231390,6 +231390,51 @@
   },
   {
     "resourceBoxPurpose": "billing_shop_item",
+    "id": 499,
+    "resourceBoxType": "expand",
+    "details": [
+      {
+        "resourceBoxPurpose": "billing_shop_item",
+        "resourceBoxId": 499,
+        "seq": 1,
+        "resourceType": "paid_jewel",
+        "resourceQuantity": 10500
+      },
+      {
+        "resourceBoxPurpose": "billing_shop_item",
+        "resourceBoxId": 499,
+        "seq": 2,
+        "resourceType": "jewel",
+        "resourceQuantity": 1800
+      },
+      {
+        "resourceBoxPurpose": "billing_shop_item",
+        "resourceBoxId": 499,
+        "seq": 3,
+        "resourceType": "material",
+        "resourceId": 16,
+        "resourceQuantity": 1
+      },
+      {
+        "resourceBoxPurpose": "billing_shop_item",
+        "resourceBoxId": 499,
+        "seq": 4,
+        "resourceType": "material",
+        "resourceId": 17,
+        "resourceQuantity": 30
+      },
+      {
+        "resourceBoxPurpose": "billing_shop_item",
+        "resourceBoxId": 499,
+        "seq": 5,
+        "resourceType": "material",
+        "resourceId": 57,
+        "resourceQuantity": 5
+      }
+    ]
+  },
+  {
+    "resourceBoxPurpose": "billing_shop_item",
     "id": 500,
     "resourceBoxType": "expand",
     "details": [
@@ -1152788,6 +1152833,53 @@
     ]
   },
   {
+    "resourceBoxPurpose": "serial_code_campaign_reward",
+    "id": 10016,
+    "resourceBoxType": "expand",
+    "description": "SNSキャンペーン施策用",
+    "details": [
+      {
+        "resourceBoxPurpose": "serial_code_campaign_reward",
+        "resourceBoxId": 10016,
+        "seq": 1,
+        "resourceType": "boost_item",
+        "resourceId": 9,
+        "resourceQuantity": 1
+      },
+      {
+        "resourceBoxPurpose": "serial_code_campaign_reward",
+        "resourceBoxId": 10016,
+        "seq": 2,
+        "resourceType": "material",
+        "resourceId": 57,
+        "resourceQuantity": 1
+      },
+      {
+        "resourceBoxPurpose": "serial_code_campaign_reward",
+        "resourceBoxId": 10016,
+        "seq": 3,
+        "resourceType": "jewel",
+        "resourceQuantity": 300
+      },
+      {
+        "resourceBoxPurpose": "serial_code_campaign_reward",
+        "resourceBoxId": 10016,
+        "seq": 4,
+        "resourceType": "material",
+        "resourceId": 17,
+        "resourceQuantity": 10
+      },
+      {
+        "resourceBoxPurpose": "serial_code_campaign_reward",
+        "resourceBoxId": 10016,
+        "seq": 5,
+        "resourceType": "material",
+        "resourceId": 15,
+        "resourceQuantity": 100
+      }
+    ]
+  },
+  {
     "resourceBoxPurpose": "shop_item",
     "id": 1001,
     "resourceBoxType": "expand",
@@ -1190318,6 +1190410,21 @@
         "seq": 1,
         "resourceType": "music",
         "resourceId": 785,
+        "resourceQuantity": 1
+      }
+    ]
+  },
+  {
+    "resourceBoxPurpose": "shop_item",
+    "id": 100028,
+    "resourceBoxType": "expand",
+    "details": [
+      {
+        "resourceBoxPurpose": "shop_item",
+        "resourceBoxId": 100028,
+        "seq": 1,
+        "resourceType": "music",
+        "resourceId": 843,
         "resourceQuantity": 1
       }
     ]
