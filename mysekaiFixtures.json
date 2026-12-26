@@ -37752,6 +37752,72 @@
     "secondPutCost": 2
   },
   {
+    "id": 1104,
+    "mysekaiFixtureType": "normal",
+    "name": "Kadomatsu",
+    "pronunciation": "kadomatsu",
+    "flavorText": "Kadomatsu",
+    "seq": 30024001,
+    "gridSize": {
+      "width": 2,
+      "depth": 2,
+      "height": 4
+    },
+    "mysekaiFixtureMainGenreId": 2,
+    "mysekaiFixtureSubGenreId": 9,
+    "mysekaiFixtureHandleType": "none",
+    "mysekaiSettableSiteType": "any",
+    "mysekaiSettableLayoutType": "floor",
+    "mysekaiFixturePutType": "none",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 2,
+    "mysekaiFixtureTagGroup": {
+      "id": 1104,
+      "mysekaiFixtureTagId1": 11019,
+      "mysekaiFixtureTagId2": 94
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0024_fixture_kadomatsu1",
+    "firstPutCost": 30,
+    "secondPutCost": 2
+  },
+  {
+    "id": 1105,
+    "mysekaiFixtureType": "normal",
+    "name": "Kagami Mochi",
+    "pronunciation": "kagamimochi",
+    "flavorText": "Kagami Mochi",
+    "seq": 30024002,
+    "gridSize": {
+      "width": 2,
+      "depth": 2,
+      "height": 2
+    },
+    "mysekaiFixtureMainGenreId": 3,
+    "mysekaiFixtureSubGenreId": 13,
+    "mysekaiFixtureHandleType": "none",
+    "mysekaiSettableSiteType": "any",
+    "mysekaiSettableLayoutType": "floor",
+    "mysekaiFixturePutType": "put_target",
+    "mysekaiFixtureAnotherColors": [],
+    "mysekaiFixturePutSoundId": 1,
+    "mysekaiFixtureTagGroup": {
+      "id": 1105,
+      "mysekaiFixtureTagId1": 11020,
+      "mysekaiFixtureTagId2": 94
+    },
+    "isAssembled": true,
+    "isDisassembled": true,
+    "mysekaiFixturePlayerActionType": "no_action",
+    "isGameCharacterAction": false,
+    "assetbundleName": "mdl_ext0024_fixture_kagamimochi1",
+    "firstPutCost": 30,
+    "secondPutCost": 2
+  },
+  {
     "id": 1106,
     "mysekaiFixtureType": "normal",
     "name": "Limited Style #2 Honami Plushie (S)",
