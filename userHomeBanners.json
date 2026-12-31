@@ -53,17 +53,6 @@
     "endAt": 1799524799000
   },
   {
-    "homeBannerId": 1238,
-    "seq": 100,
-    "homeBannerType": "general",
-    "name": "2026 Christmas Premium Gift Gacha",
-    "assetbundleName": "banner_gacha101206_gl",
-    "transitionDestinationType": "gacha",
-    "transitionDestinationId": 101206,
-    "startAt": 1797710400000,
-    "endAt": 1798747199000
-  },
-  {
     "homeBannerId": 100351,
     "seq": 45,
     "homeBannerType": "general",
@@ -84,17 +73,6 @@
     "transitionDestinationId": 870,
     "startAt": 1798315200000,
     "endAt": 1799092799000
-  },
-  {
-    "homeBannerId": 100491,
-    "seq": 110,
-    "homeBannerType": "general",
-    "name": "[ガチャ]モモジャン箱イベ_ガチャバナー",
-    "assetbundleName": "banner_gacha872",
-    "transitionDestinationType": "gacha",
-    "transitionDestinationId": 872,
-    "startAt": 1797883200000,
-    "endAt": 1798747199000
   },
   {
     "homeBannerId": 100493,
@@ -119,6 +97,39 @@
     "endAt": 1798833599000
   },
   {
+    "homeBannerId": 100502,
+    "seq": 50,
+    "homeBannerType": "general",
+    "name": "2027 New Year Bloom Festival Gacha",
+    "assetbundleName": "banner_gacha880",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 880,
+    "startAt": 1798747200000,
+    "endAt": 1799092799000
+  },
+  {
+    "homeBannerId": 100507,
+    "seq": 155,
+    "homeBannerType": "general",
+    "name": "2027 New Year Premium Gift Gacha",
+    "assetbundleName": "banner_gacha878",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 878,
+    "startAt": 1798747200000,
+    "endAt": 1799697599000
+  },
+  {
+    "homeBannerId": 100508,
+    "seq": 200,
+    "homeBannerType": "general",
+    "name": "[ガチャ][2026新春]お正月無料ガチャ",
+    "assetbundleName": "banner_gacha879",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 879,
+    "startAt": 1798747200000,
+    "endAt": 1799063999000
+  },
+  {
     "homeBannerId": 100509,
     "seq": 160,
     "homeBannerType": "general",
@@ -126,6 +137,28 @@
     "assetbundleName": "banner_shop_newyear2026",
     "transitionDestinationType": "billing_shop_for_jewel",
     "startAt": 1798659000000,
+    "endAt": 1799697599000
+  },
+  {
+    "homeBannerId": 100512,
+    "seq": 150,
+    "homeBannerType": "general",
+    "name": "2027 New Year 50-50 Your Pick Gacha",
+    "assetbundleName": "banner_gacha883",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 883,
+    "startAt": 1798747200000,
+    "endAt": 1799697599000
+  },
+  {
+    "homeBannerId": 100513,
+    "seq": 140,
+    "homeBannerType": "general",
+    "name": "2027 New Year's Lucky Bag Gacha",
+    "assetbundleName": "banner_gacha882",
+    "transitionDestinationType": "gacha",
+    "transitionDestinationId": 882,
+    "startAt": 1798747200000,
     "endAt": 1799697599000
   }
 ]
